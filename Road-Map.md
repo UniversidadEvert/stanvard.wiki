@@ -1,3 +1,3 @@
 Hola Mundo 
 
-Esta Imagen se usara para la landing page ![Paisaje](http://imgur.com/l6EJXqZ)
+Esta Imagen se usara para la landing page ![](http://imgur.com/a/8SPom)
